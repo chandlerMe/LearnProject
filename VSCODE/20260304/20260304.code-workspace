@@ -1,0 +1,23 @@
+{
+	"folders": [
+		{
+			"name": "20260304",
+			"path": "."
+		},
+		{
+			"name": "data",
+			"path": "../data"
+		},
+		{
+			"name": "notes",
+			"path": "../notes"
+		},
+		{
+			"name": "paper",
+			"path": "../paper"
+		}
+	],
+	"settings": {
+		"python.analysis.supportAllPythonDocuments": true
+	}
+}
